@@ -43,7 +43,6 @@ Díky přístupu "AI Augmented Code" dosahuje extrémní rychlosti a efektivity 
 - **BK SERVIS (2025):** Landing page pro autoservis (Bez Komprese Servis). Statický web optimalizovaný na výkon (Brotli/Gzip, WebP, responsive srcset, inline critical CSS). — [bezkompreseservis.cz](https://bezkompreseservis.cz)
 - **BK TECHNIKA (2026):** One-page web pro firmu nabízející zemní práce a půjčovnu minibagru v regionu Klatovy. Vanilla HTML/CSS/JS, CookieConsent v3, GA4, optimalizace na místní SEO/GEO. — [bezkompresetechnika.cz](https://bezkompresetechnika.cz)
 - **MENZI MUCK (podpora):** Průběžná údržba a aktualizace WordPress webu — [menzimuck.eu](https://menzimuck.eu)
-- **PRÁCE NA HAKU (podpora):** WordPress instalace a podpora — [pracenahaku.cz](https://pracenahaku.cz)
 - **KACIMAREZU (podpora):** Podpora a údržba WordPress webu — [kacimarezu.cz](https://kacimarezu.cz)
 
 ---
