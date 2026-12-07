@@ -1,0 +1,20 @@
+# Neveřejná galerie designů: sdílí se jen přímým odkazem.
+# Zakazuje indexaci všem robotům pro všechny soubory ve složce (HTML i náhledy).
+# Záměrně NENÍ v robots.txt ani sitemap.xml (robots.txt by cestu veřejně prozradil
+# a zároveň by robotům bránil přečíst si noindex).
+<IfModule mod_headers.c>
+    Header always set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai"
+    Header always set Referrer-Policy "no-referrer"
+</IfModule>
+
+# Blokace známých AI/SEO crawlerů (bez mod_rewrite, aby se nerozbilo zděděné
+# přesměrování na HTTPS / bez www z kořenového .htaccess)
+<IfModule mod_setenvif.c>
+    SetEnvIfNoCase User-Agent "(GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|CCBot|Google-Extended|PerplexityBot|Bytespider|Amazonbot|Applebot-Extended|meta-externalagent|AhrefsBot|SemrushBot|MJ12bot|DotBot|Diffbot|ImagesiftBot|cohere-ai)" blocked_bot
+</IfModule>
+<IfModule mod_authz_core.c>
+    <RequireAll>
+        Require all granted
+        Require not env blocked_bot
+    </RequireAll>
+</IfModule>
