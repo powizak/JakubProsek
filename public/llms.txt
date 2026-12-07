@@ -44,6 +44,8 @@ Díky přístupu "AI Augmented Code" dosahuje extrémní rychlosti a efektivity 
 - **BK TECHNIKA (2026):** One-page web pro firmu nabízející zemní práce a půjčovnu minibagru v regionu Klatovy. Vanilla HTML/CSS/JS, CookieConsent v3, GA4, optimalizace na místní SEO/GEO. — [bezkompresetechnika.cz](https://bezkompresetechnika.cz)
 - **MENZI MUCK (podpora):** Průběžná údržba a aktualizace WordPress webu — [menzimuck.eu](https://menzimuck.eu)
 - **KACIMAREZU (podpora):** Podpora a údržba WordPress webu — [kacimarezu.cz](https://kacimarezu.cz)
+- **ZAPARKUJ LEVNĚ (podpora):** Doladění webu a jeho průběžná správa — [zaparkujlevne.cz](https://www.zaparkujlevne.cz)
+- **PARKOVATO (podpora):** Rezervační systém pro weby nabízející parkování u letiště. Převzetí běžícího projektu a jeho další správa a rozvoj.
 
 ---
 

@@ -617,6 +617,11 @@ a {
   }
 }
 
+/* Reference without a public link: no lift, it is not clickable */
+div.reference-item:hover {
+  transform: none;
+}
+
 /* Contact Section */
 .contact-section {
   text-align: center;
