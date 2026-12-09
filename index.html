@@ -129,6 +129,23 @@
         </ul>
     </nav>
 
+    <!-- Mobile Navigation (replaces sidebar-nav on small screens) -->
+    <button id="mobile-nav-toggle" class="mobile-nav-toggle" type="button" aria-expanded="false"
+        aria-controls="mobile-nav" aria-label="Otevřít navigaci">
+        <span class="mobile-nav-toggle__bar" aria-hidden="true"></span>
+        <span class="mobile-nav-toggle__bar" aria-hidden="true"></span>
+        <span class="mobile-nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigace mezi sekcemi" hidden>
+        <ul class="nav-links">
+            <li><a href="#hero" data-section="hero" class="active"><span class="mobile-nav__code">0001</span> Úvod</a></li>
+            <li><a href="#about" data-section="about"><span class="mobile-nav__code">0010</span> O mně</a></li>
+            <li><a href="#services" data-section="services"><span class="mobile-nav__code">0011</span> Služby</a></li>
+            <li><a href="#portfolio" data-section="portfolio"><span class="mobile-nav__code">0100</span> Portfolio</a></li>
+            <li><a href="#contact" data-section="contact"><span class="mobile-nav__code">0101</span> Kontakt</a></li>
+        </ul>
+    </nav>
+
     <main id="scroller-container">
         <!-- HERO SECTION -->
         <section id="hero" class="section hero-section" data-index="0">
@@ -475,10 +492,10 @@
                 <div class="partners">
                     <h3>Partners</h3>
                     <div class="partner-links">
-                        <a href="http://www.bezkompresemedia.cz" target="_blank" rel="noopener noreferrer">Bez Komprese
+                        <a href="https://bezkompresemedia.cz" target="_blank" rel="noopener noreferrer">Bez Komprese
                             Media</a>
                         <span class="separator">/</span>
-                        <a href="http://www.hsd.cz" target="_blank" rel="noopener noreferrer">HW Support</a>
+                        <a href="https://www.hsd.cz" target="_blank" rel="noopener noreferrer">HW Support</a>
                     </div>
                 </div>
                 <p>&copy; 2026 Jakub Prošek. Powered by AI Intelligence & Human Drive. | <a href="/llms.txt"
